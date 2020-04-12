@@ -1,4 +1,4 @@
-# Linux kernel
+# 2.1 Linux kernel
 ## what is linux kernel
 Linux kernel is a central software layer that manages and allocates computer resources (i.e., the CPU, RAM, and devices).
 Linux kernel executable resides at the pathname /boot/vmlinuz, e.g. vmlinuz-4.15.0-88-generic
@@ -22,5 +22,9 @@ system calls
 ## Kernel mode and user mode
 Areas of virtual memory can be marked as being part of user space or
 kernel space.
-
+## Process versus kernel views of the system
+Difference between Process and kernel:a process can request that the kernel create another process.
+a Process can not create another process and can not finish itself.
+Kernel controlls everything about processes.
+# 2.4 Single Directory Hierarchy, Directories, Links, and Files
 
