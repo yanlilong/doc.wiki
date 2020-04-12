@@ -9,3 +9,16 @@ Linux is a preemptive multitasking(抢占式多任务) operating system, Multita
 multiple processes (i.e., running programs) can simultaneously reside in memory and each may receive use of the CPU(s). Preemptive means that the rules governing which processes receive use of the CPU and for how long are determined by the kernel process scheduler.
 
 ### Memory management
+* Processes are isolated from one another and from the kernel.
+* Only part of a process needs to be kept in memory.
+### Provision of a file system
+### Creation and termination of processes
+### Access to devices
+### Networking
+### Provision of a system call application programming interface (API)*
+Processes can request the kernel to perform various tasks using kernel entry points known as
+system calls
+
+## Kernel mode and user mode
+
+
