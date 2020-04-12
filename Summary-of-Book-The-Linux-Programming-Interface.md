@@ -1,0 +1,11 @@
+# Linux kernel
+## what is linux kernel
+Linux kernel is a central software layer that manages and allocates computer resources (i.e., the CPU, RAM, and devices).
+Linux kernel executable resides at the pathname /boot/vmlinuz, e.g. vmlinuz-4.15.0-88-generic
+
+## kernel performs the following tasks
+### Process scheduling
+Linux is a preemptive multitasking(抢占式多任务) operating system, Multitasking means that
+multiple processes (i.e., running programs) can simultaneously reside in memory and each may receive use of the CPU(s). Preemptive means that the rules governing which processes receive use of the CPU and for how long are determined by the kernel process scheduler.
+
+### Memory management
