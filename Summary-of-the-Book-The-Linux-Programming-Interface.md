@@ -20,5 +20,7 @@ Processes can request the kernel to perform various tasks using kernel entry poi
 system calls
 
 ## Kernel mode and user mode
+Areas of virtual memory can be marked as being part of user space or
+kernel space.
 
 
