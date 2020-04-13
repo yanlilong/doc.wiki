@@ -36,3 +36,16 @@ A symbolic link provides an alternative name for a file. Symbolic link is a spec
 ## Filters
 1. A filter is the name often applied to a program that reads its input from stdin, performs some transformation of that input, and writes the transformed data to stdout. 
 1. Examples of filters include cat, grep, tr, sort, wc, sed, and awk.
+
+# 2.7 Processes
+* A process is an instance of an executing program. When a program is executed, the kernel loads the code of the program into virtual memory, allocates space for program variables, and sets up kernel bookkeeping(簿记) data structures to record various information (such as process ID, termination status, user IDs, and
+group IDs) about the process.
+* processes are the entities among which the kernel must share the various resources of the computer
+
+## Process memory layout
+A Process has the following segments(parts):
+* Text: the instructions of the program.
+* Data: the static variables used by the program.
+* Heap: an area from which programs can dynamically allocate extra memory.
+* Stack: a piece of memory that grows and shrinks(缩小) as functions are called and return and that is used to allocate storage for local variables and function call linkage information.
+
