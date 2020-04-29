@@ -23,7 +23,7 @@ which grant type has this protocol?
 
 ## Authorization Grant
 * authorization code
-* implicit
+* implicit隐含的
 * resource owner password credentials
 * client credentials
 
