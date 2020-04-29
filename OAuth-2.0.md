@@ -1,1 +1,31 @@
 # OAuth 2.0
+OAuth 2.0 enables a third-party application to obtain limited to an HTTP service, either on behalf of a resource owner by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf.
+open questions:
+1. how can define limited resource?
+
+## OAuth Roles
+OAuth defines four roles:
+* resource owner
+* resource server
+* client
+* authorization server
+The server issuing access tokens to the client after successfully authenticating the resource owner and obtaining authorization.
+## OAuth 2.0 Protocol Flow
+Protocol Flow is very import to understand Logic of this protocol.
+1.Client send Authorization Request to resource owner
+2.resource owner send **grant Authorization** to client
+which grant type has this protocol?
+3.client send this grant Authorization from resource owner to Authorization server
+4.Authorization send access token to client
+5.client send access token to resource server
+6.resource server send protected resource to client 
+
+
+## Authorization Grant
+* authorization code
+* implicit
+* resource owner password credentials
+* client credentials
+
+**as well as an extensibility mechanism for defining additional types**
+
