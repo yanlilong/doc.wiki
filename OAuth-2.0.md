@@ -29,3 +29,14 @@ which grant type has this protocol?
 
 **as well as an extensibility mechanism for defining additional types**
 
+## HTTP Redirections
+HTTP 302 state code, OAuth2 protocol extensions HTTP redirections
+
+## OAuth use case Analyse
+###  GitLab as an OAuth2 provider
+Gitlab support the following authorization flows:
+* web application flow
+request authorization code with the GET endpoint: 
+(https://gitlab.example.com/oauth/authorize?client_id=APP_ID&redirect_uri=REDIRECT_URI&response_type=code&state=YOUR_UNIQUE_STATE_HASH&scope=REQUESTED_SCOPES)
+* implicit grant flow
+* resource owner password credentials flows
