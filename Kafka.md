@@ -2,6 +2,54 @@
 Kafka is to be used in the real-time streaming data architectures to provide real-time analytics.
 Kafka has excellent performance, but is not good for Complex event process and   data aggregations
 
+Kafka uses ZooKeeper  to store its metadata. for example. location of partitions and the configuration of topics
+Kafka has a  zookeeper single node Zookeeper instance
+start the instance with the following script bin/zookeeper-server-start.sh:
+
+the following properties config for zookeper:
+# the directory where the snapshot is stored.
+dataDir=/tmp/zookeeper
+# the port at which the clients will connect
+clientPort=2181
+# disable the per-ip limit on the number of connections since this is a non-production config
+maxClientCnxns=0
+# Disable the adminserver by default to avoid port conflicts.
+# Set the port to something non-conflicting if choosing to enable this
+admin.enableServer=false?????
+# admin.serverPort=8080
+
+
+
+ 
+
+`if [ $# -lt 1 ];
+then
+	echo "USAGE: $0 [-daemon] zookeeper.properties"
+	exit 1
+fi
+base_dir=$(dirname $0)
+
+if [ "x$KAFKA_LOG4J_OPTS" = "x" ]; then
+    export KAFKA_LOG4J_OPTS="-Dlog4j.configuration=file:$base_dir/../config/log4j.properties"
+fi
+
+if [ "x$KAFKA_HEAP_OPTS" = "x" ]; then
+    export KAFKA_HEAP_OPTS="-Xmx512M -Xms512M"
+fi
+
+EXTRA_ARGS=${EXTRA_ARGS-'-name zookeeper -loggc'}
+
+COMMAND=$1
+case $COMMAND in
+  -daemon)
+     EXTRA_ARGS="-daemon "$EXTRA_ARGS
+     shift
+     ;;
+ *)
+     ;;
+esac
+
+exec $base_dir/kafka-run-class.sh $EXTRA_ARGS org.apache.zookeeper.server.quorum.QuorumPeerMain "$@"`
 ## Kafka Spring example
 ### Topic config
  KafkaAdmin class can  can automatically add topics to the broker.
