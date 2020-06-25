@@ -25,15 +25,20 @@ Set the port to something non-conflicting if choosing to enable this
 
 admin.enableServer=false?????
 admin.serverPort=8080`
-if parameter less than 1, print USAGE: bin/zookeeper-server-start.sh [-daemon] zookeeper.properties
-The variable $0 is the basename of the program as it was called, in this script, the basename is bin/zookeeper-server-start.sh
--daemon表示以后台进程运行
-if KAFKA_LOG4J_OPTS 为空， 把kafka /config/log4j.properties 作为 log4j的配置文件
+
+
 
 `if [ $# -lt 1 ];
 then    echo "USAGE: $0 [-daemon] zookeeper.properties"   exit 1    fi    base_dir=$(dirname $0)    if [ "x$KAFKA_LOG4J_OPTS" = "x" ]; then  export KAFKA_LOG4J_OPTS="-Dlog4j.configuration=file:$base_dir/../config/log4j.properties"  fi
 if [ "x$KAFKA_HEAP_OPTS" = "x" ]; then   export KAFKA_HEAP_OPTS="-Xmx512M -Xms512M"  fi   EXTRA_ARGS=${EXTRA_ARGS-'-name zookeeper -loggc'}
 COMMAND=$1    case $COMMAND in   -daemon)   EXTRA_ARGS="-daemon "$EXTRA_ARGS   shift   ;;  *)   ;;    esac    exec $base_dir/kafka-run-class.sh $EXTRA_ARGS org.apache.zookeeper.server.quorum.QuorumPeerMain "$@"`    
+
+if the script hasn't parameters( less than 1), print USAGE: bin/zookeeper-server-start.sh [-daemon] zookeeper.properties
+
+The variable $0 is the basename of the program as it was called, in this script, the basename is bin/zookeeper-server-start.sh
+-daemon表示以后台进程运行
+
+if KAFKA_LOG4J_OPTS 为空， 把kafka /config/log4j.properties 作为 log4j的配置文件
 
 ## Kafka Spring example
 ### Topic config
