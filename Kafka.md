@@ -40,6 +40,14 @@ The variable $0 is the basename of the program as it was called, in this script,
 
 if KAFKA_LOG4J_OPTS 为空， 把kafka /config/log4j.properties 作为 log4j的配置文件
 
+$@ is all of the parameters passed to the script. 
+
+### Start Kafka
+
+
+
+
+
 ## Kafka Spring example
 ### Topic config
  KafkaAdmin class can  can automatically add topics to the broker.
