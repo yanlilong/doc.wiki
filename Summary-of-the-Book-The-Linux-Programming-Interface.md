@@ -49,3 +49,10 @@ A Process has the following segments(parts):
 * Heap: an area from which programs can dynamically allocate extra memory.
 * Stack: a piece of memory that grows and shrinks(缩小) as functions are called and return and that is used to allocate storage for local variables and function call linkage information.
 
+# Daemons
+ A daemon is a process, that is long-lived and run in the background and has no controlling terminal.
+
+ certain daemons are run as kernel threads
+
+ the following processes sind daemons:
+cron, sshd, httpd and inetd
