@@ -12,7 +12,7 @@ als message broker to decouple processing from data producers and to buffer unpr
 
 
 # Usage of ZooKeeper in karfka
-Kafka uses ZooKeeper  to store its metadata. for example. location of partitions and the configuration of topics
+Kafka uses ZooKeeper  to store its metadata. For Example: location of partitions and the configuration of topics
 Kafka has a  zookeeper single node Zookeeper instance
 start the instance with the following script bin/zookeeper-server-start.sh:
 
