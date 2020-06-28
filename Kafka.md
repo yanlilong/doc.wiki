@@ -1,7 +1,11 @@
-# Kafka
+# Kafka Definition
 Kafka is to be used in the real-time streaming data architectures to provide real-time analytics.
 Kafka has excellent performance, but is not good for Complex event process and   data aggregations
+# Kafka usecase
+# Kafka Architecture
 
+
+# Usage of ZooKeeper in karfka
 Kafka uses ZooKeeper  to store its metadata. for example. location of partitions and the configuration of topics
 Kafka has a  zookeeper single node Zookeeper instance
 start the instance with the following script bin/zookeeper-server-start.sh:
