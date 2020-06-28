@@ -2,6 +2,11 @@
 Kafka is to be used in the real-time streaming data architectures to provide real-time analytics.
 Kafka has excellent performance, but is not good for Complex event process and   data aggregations
 ## Kafka usecases
+### Messaging
+als message broker to decouple processing from data producers and to buffer unprocessed messages or other usecases.
+### Website Activity Tracking
+### Metrics
+### Log Affregation
 
 ##  Kafka Architecture
 
