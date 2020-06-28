@@ -6,7 +6,7 @@ Kafka has excellent performance, but is not good for Complex event process and  
 als message broker to decouple processing from data producers and to buffer unprocessed messages or other usecases.
 ### Website Activity Tracking
 ### Metrics
-### Log Affregation
+### Log Aggregation
 
 ##  Kafka Architecture
 
