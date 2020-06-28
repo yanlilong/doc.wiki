@@ -7,6 +7,9 @@ als message broker to decouple processing from data producers and to buffer unpr
 ### Website Activity Tracking
 ### Metrics
 ### Log Aggregation
+### Stream Processing
+### Event Sourcing
+### Commit Log
 
 ##  Kafka Architecture
 
