@@ -1,0 +1,13 @@
+Docker commands
+docker exec:
+into a docker container
+
+`$ sudo docker exec --help`
+
+`$ sudo docker ps`
+
+`$ sudo docker exec -it e9df95f4b1e3 /bin/bash`
+
+`[root@e9df95f4b1e3 tomcat]# ls
+alf_data      alfresco-mmt  bin           conf             include  LICENSE  native-jni-lib  README.md      RUNNING.txt  temp     work
+alfresco.log  amps          BUILDING.txt  CONTRIBUTING.md  lib      logs     NOTICE          RELEASE-NOTES  shared       webapps`
