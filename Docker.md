@@ -1,6 +1,6 @@
 Docker commands
 1. docker exec:
-into a docker container
+into a docker container and review all files of this container
 
 `$ sudo docker exec --help`
 
