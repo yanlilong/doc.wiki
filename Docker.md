@@ -1,5 +1,5 @@
 Docker commands
-docker exec:
+1. docker exec:
 into a docker container
 
 `$ sudo docker exec --help`
@@ -11,3 +11,9 @@ into a docker container
 `[root@e9df95f4b1e3 tomcat]# ls
 alf_data      alfresco-mmt  bin           conf             include  LICENSE  native-jni-lib  README.md      RUNNING.txt  temp     work
 alfresco.log  amps          BUILDING.txt  CONTRIBUTING.md  lib      logs     NOTICE          RELEASE-NOTES  shared       webapps`
+
+2. remove docker volume:
+
+stop docker container and remove docker volume
+
+`docker volume rm --force docrobot-db-volume`
