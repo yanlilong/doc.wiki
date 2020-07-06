@@ -1,0 +1,1 @@
+Arrays.asList with a single argument wastes memory and is less performant than Collections.singletonList
