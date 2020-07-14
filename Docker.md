@@ -20,6 +20,6 @@ stop docker container and remove docker volume
 
 find file in container:
 
-`Run the image as docker run -it yourimage /bin/bash
-Now you are in interactive mode.
-Then use find / -name filename`
+`Run the image as docker run -it yourimage /bin/bash`
+`Now you are in interactive mode.`
+`Then use find / -name filename`
