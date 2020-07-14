@@ -17,3 +17,9 @@ alfresco.log  amps          BUILDING.txt  CONTRIBUTING.md  lib      logs     NOT
 stop docker container and remove docker volume
 
 `docker volume rm --force docrobot-db-volume`
+
+find file in container:
+
+Run the image as docker run -it yourimage /bin/bash
+Now you are in interactive mode.
+Then use find / -name filename
