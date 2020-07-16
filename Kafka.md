@@ -67,6 +67,7 @@ $@ is all of the parameters passed to the script.
 BOOTSTRAP_SERVERS_CONFIG the default config  "kafka-broker1:9092" (streaming server config)
  bootstrap.servers: A list of host/port pairs to use for establishing the initial connection to the Kafka cluster.
 ### Producer config
+KafkaProducerist a client to create a producer to send records with strings containing sequential numbers as the key/value pairs. 
 ### Publishing Messages
 ### Consumer config
 ### Consumer Messages
