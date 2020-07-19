@@ -1,3 +1,3 @@
 ### Alfresco
 
-1. Alfresco security
+[Alfresco Bootstrap Process](https://github.com/yanlilong/doc/wiki/Alfresco-Bootstrap)
