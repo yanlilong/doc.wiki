@@ -58,7 +58,9 @@ $@ is all of the parameters passed to the script.
 ### Start Kafka
 
 
-
+### KafkaProducer
+KafkaProducker is a class of Kafka Producker API, That means, it is a client of kafka 
+ This client allows applications to send streams of data to topics in the Kafka cluster. 
 
 
 ## Kafka Spring example
