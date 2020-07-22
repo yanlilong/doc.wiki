@@ -61,6 +61,16 @@ $@ is all of the parameters passed to the script.
 ### KafkaProducer
 KafkaProducker is a class of Kafka Producker API, That means, it is a client of kafka 
  This client allows applications to send streams of data to topics in the Kafka cluster. 
+KafkaProducer uses the following config setting parameters:
+1. Acks
+The Kafka Producer configures acks to control record durability. The ”all” acks setting ensures full commit of record to all replicas and is most durable and least fast setting(slowly setting).
+2.batch.size 
+The producer config property batch.size defaults to 16K bytes
+3.linger.ms
+The producer config property linger.ms defaults to 0. You can set this so that the Producer will wait this long before sending if batch size not exceeded.
+4.buffer.memory
+ The buffer.memory controls total memory available to a producer for buffering. If records get sent faster than they can be transmitted to Kafka then and this buffer will get exceeded then additional send calls block up to max.block.ms after then Producer throws a TimeoutException
+
 
 
 ## Kafka Spring example
