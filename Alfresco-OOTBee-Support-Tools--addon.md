@@ -7,3 +7,6 @@ This Plugin provided set of tools to help troubleshoot performance issues, e.g.T
 
 ### Alfresco support tools
 Alfresco support tools faces to edition version, OOTBee support Tools addon can be used for community version of alfresco.
+
+### Installation of addon
+https://github.com/OrderOfTheBee/ootbee-support-tools
