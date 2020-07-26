@@ -72,6 +72,10 @@ The producer config property linger.ms defaults to 0. You can set this so that t
  The buffer.memory controls total memory available to a producer for buffering. If records get sent faster than they can be transmitted to Kafka then and this buffer will get exceeded then additional send calls block up to max.block.ms after then Producer throws a TimeoutException
 
 
+### Difference between .close() and .flush()
+
+
+
 
 ## Kafka Spring example
 ### Topic config
