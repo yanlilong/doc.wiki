@@ -27,3 +27,15 @@ find file in container:
 3. restart docker container
 
 `docker restart prod_libreoffice_1`
+
+4.`ip addr show docker0`
+
+get host maschine ip adresse of docker
+
+4: `docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 02:42:91:72:0b:d4 brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::42:91ff:fe72:bd4/64 scope link 
+       valid_lft forever preferred_lft forever`
+
