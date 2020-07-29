@@ -14,10 +14,13 @@ Overlay networks connect multiple Docker daemons together and enable swarm servi
  
 4. macvlan
 
+
+
 assign MAC address to a container
 
 5. none
 
 disable all networking
+
 6. Network plugins
 use third-party network plugins with Docker, e.g. weave net
