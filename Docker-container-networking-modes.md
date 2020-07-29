@@ -6,7 +6,23 @@ Bridge is the default network driver. Containers on different bridge networks ca
 
 2. host
 
-Container shares shares the host’s networking namespace
+Container shares shares the host’s networking namespace.
+
+Use case:
+一个Kafka server 运行在宿主机上，alfresco content service 运行在docker container 上，在acs里通过一个kafka producer 客户机向宿主机的kafka serve发送 message,并通过宿主机上的kafka consumer client 接收message.
+一种方式是kafka server 的bootstrapservers 配置参数用docker 的宿主机 docker0 ip:172.17.0.1
+
+Command: `ip addr show docker0`
+
+`3: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default`
+ 
+    `link/ether 02:42:9b:8d:30:52 brd ff:ff:ff:ff:ff:ff`
+
+    `inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0`
+
+       `valid_lft forever preferred_lft forever`
+
+
 
 3. overlay
 
