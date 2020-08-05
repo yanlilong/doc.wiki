@@ -71,6 +71,13 @@ The producer config property linger.ms defaults to 0. You can set this so that t
 4.buffer.memory
  The buffer.memory controls total memory available to a producer for buffering. If records get sent faster than they can be transmitted to Kafka then and this buffer will get exceeded then additional send calls block up to max.block.ms after then Producer throws a TimeoutException
 
+###Kafka Consumer
+Implementation of a consumer:
+
+1. set properties for consumer config
+2. create KafkaConsumer object
+3 subscribe to the topic
+4.receive messages
 
 ### Difference between .close() and .flush()
 
