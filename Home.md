@@ -4,3 +4,4 @@
 2. [Behavior-Driven-Development](https://github.com/yanlilong/doc/wiki/Behavior-Driven-Development(BBD))
 3. [Kafka](https://github.com/yanlilong/doc/wiki/Kafka)
 4. [Docker explained](https://github.com/yanlilong/doc/wiki/Docker-explained)
+5. [Enterprise-Integration-Patterns](https://github.com/yanlilong/doc/wiki/Enterprise-Integration-Patterns)
