@@ -1,0 +1,2 @@
+1. BOOT-INF folder
+ Spring Boot application load form Boot-INF folder . Application classes should be placed in a nested BOOT-INF/classes directory. Dependencies should be placed in a nested BOOT-INF/lib directory.
