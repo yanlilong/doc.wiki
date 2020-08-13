@@ -6,3 +6,5 @@ Spring boot deplyment
  the home for the MANIFEST.MF file. This file contains meta data about the contents of the JAR. For example, there is an entry called Main-Class that specifies the name of the Java class with the static main() for executable JAR files.
 
 Spring boot anotation:
+@Value
+This Annotation is used to inject a system propery, the property is configued in  application.proerties or application.yml
