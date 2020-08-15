@@ -95,3 +95,6 @@ The producer consists of a pool of buffer space
 ### Publishing Messages
 ### Consumer config
 ### Consumer Messages
+
+### Kafka Serializer
+In kafka producer and consumer config, we must configure serializer and deserializer for topic.
