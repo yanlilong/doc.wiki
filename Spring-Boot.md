@@ -14,6 +14,11 @@ Annotation used at the field or method/constructor parameter level that indicate
 This Annotation is used to inject a system property from application.properies or application.yml to a config class, the property is configued in  application.properties or application.yml.
 
 
+
+Test, whether docker config error or spring-boot project self config error
+at first, start spring-boot project with mvn spring-boot:run, if the start without error, that means, docker config error
+
+
 Spring Boot
 application.yml
 application and application.properties 
