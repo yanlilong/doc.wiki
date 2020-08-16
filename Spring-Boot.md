@@ -11,4 +11,10 @@
 What is anotation:
 Annotation used at the field or method/constructor parameter level that indicates a **default value expression **for the annotated element.
 ### @Value
-This Annotation is used to inject a system property from application.properies or application.yml to a config class, the property is configued in  application.proerties or application.yml.
+This Annotation is used to inject a system property from application.properies or application.yml to a config class, the property is configued in  application.properties or application.yml.
+
+
+Spring Boot
+application.yml
+application and application.properties 
+Spring boot read application.yml,then read application.properties. If a property is configured in both files, the config of application.yml can be replaced from a config of  application.properties.
