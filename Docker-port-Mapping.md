@@ -6,3 +6,4 @@ Docker port mapping
 Usecase:
 
 Alfresco services port mapping:
+Host Port and container port must be used the same port?
