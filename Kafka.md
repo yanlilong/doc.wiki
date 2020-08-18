@@ -98,3 +98,9 @@ The producer consists of a pool of buffer space
 
 ### Kafka Serializer
 In kafka producer and consumer config, we must configure serializer and deserializer for topic.
+
+
+### Kafka in spring-boot
+in spring-boot we write a kafka consumer, this consumer subscribe an event from alfresco docrobot project.
+And used a kafka listener to subscribe event.
+How can start kafka listener?
