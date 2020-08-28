@@ -41,3 +41,4 @@ get host maschine ip adresse of docker
     inet6 fe80::42:91ff:fe72:bd4/64 scope link 
        valid_lft forever preferred_lft forever`
 
+grep "text"  alfresco.log.2020-08-25
