@@ -8,3 +8,6 @@ While the original use case for Jackson was JSON data-binding, it can now be use
 Usually Excetpion and error for common use:
 
 * `com.fasterxml.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of `` (no Creators, like default construct, exist): cannot deserialize from Object value (no delegate- or property-based Creator)`
+
+
+Serialization from java object to Json and Deserialization from Json to java Object
