@@ -11,3 +11,11 @@ Usually Excetpion and error for common use:
 
 
 Serialization from java object to Json and Deserialization from Json to java Object
+
+### ObjectMapping
+ObjectMapping is a Mapper in the databind package of jackson.
+This Mapper has the following  functionalities:
+1. Mapping from Java object to Json with methods writeValue(), WriteValueAsString()...
+2. Mapping fro Json to Java Object with Methods readValue()
+
+Use Case:
