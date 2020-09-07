@@ -19,13 +19,20 @@ if you test the class First, you must mock `second=new Second(str)`.
 You can do the following Refactoring to avoid mock method of the contructor:
 `class First {`
 
+
   `private Second second;`
 
+
   `public First(int num, Second second) {`
+
     `this.second = second;`
+
     `this.num = num;`
+
   `}`
 
   `// some other methods...`
+
+
 `}`
 
