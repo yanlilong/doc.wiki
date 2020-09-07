@@ -2,7 +2,7 @@
 Use Case 
 In Construct don't create object for variable. if your create a variable from other method. if you mock and test your class, you must at first mock this method in constructor.
 
-``Class First {`
+`Class First {`
 
     `private Second second;`
 
