@@ -26,4 +26,4 @@ Spring boot read application.yml,then read application.properties. If a property
 
 
 
-https://github.com/yanlilong/doc/wiki/Spring-Boot-Logging`[Spring-Boot-Logging](https://github.com/yanlilong/doc/wiki/Spring-Boot-Logging)`
+[Spring-Boot-Logging](https://github.com/yanlilong/doc/wiki/Spring-Boot-Logging)
