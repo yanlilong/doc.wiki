@@ -1,4 +1,5 @@
 ## Spring Boot Logging
+Don't use logging framework, but use logging facade slf4j to plug in the desired logging framework at deployment time 
 
 Use Case
 A spring boot project need logging
@@ -38,3 +39,5 @@ Log4j2 is an upgrade to Log4j
 `<artifactId>spring-boot-starter-log4j2</artifactId>`
 		
 `</dependency>`
+
+The config 
