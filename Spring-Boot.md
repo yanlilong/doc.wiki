@@ -23,3 +23,7 @@ Spring Boot
 application.yml
 application and application.properties 
 Spring boot read application.yml,then read application.properties. If a property is configured in both files, the config of application.yml can be replaced from a config of  application.properties.
+
+
+
+https://github.com/yanlilong/doc/wiki/Spring-Boot-Logging`[Spring-Boot-Logging](https://github.com/yanlilong/doc/wiki/Spring-Boot-Logging)`
