@@ -1,6 +1,6 @@
-Srping web client uses two type of web client implementation: Rest Template und WebClient.
+Spring web client uses two types of web client implementations: Rest Template and WebClient.
 ## WebCleint
-WebClient ist an interface of the Spring Web Reactive module, will be replacing the classic RestTemplate.
+WebClient is an interface of the Spring Web Reactive module, will replace the classic RestTemplate.
 Every request executes the following steps to get response:
 
     * Creating a URL object and opening the connection
