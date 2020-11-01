@@ -18,11 +18,15 @@ RestTemplate is one of the Spring's web client implementation.
 
 
 
-https://springframework.guru/spring-5-webclient/
-
-
 ### ClientHttpResponse
 ClientHttpResponse must be closed. And any created resources must be freed.
 e.g.if we tests response,  response will be closed by verify(response).
  
 `verify(response).close();`
+
+
+
+
+https://springframework.guru/spring-5-webclient/
+https://juejin.im/post/6844903903226511367
+https://springframework.guru/using-resttemplate-in-spring/
