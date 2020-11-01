@@ -1,1 +1,3 @@
-## Spring's web client implementations-RestTemplate
+## RestTemplate
+
+RestTemplate is one of the Spring's web client implementation
