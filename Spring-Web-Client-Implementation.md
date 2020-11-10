@@ -1,5 +1,8 @@
 Spring web client uses two types of web client implementations: Rest Template and WebClient.
-## WebCleint
+## WebClient
+ Webclient is a reactive, non-blocking solution. Reactive Programming defines the Programming with asynchronous data streams.
+### Backgroud of WebClient
+
 WebClient is an interface of the Spring Web Reactive module, will replace the classic RestTemplate.
 Every request executes the following steps to get response:
 
