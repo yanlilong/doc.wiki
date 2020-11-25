@@ -10,7 +10,7 @@
 
 
 
-### Difference between cancelling/delete a workflow:
+### Difference between cancelling and delete a workflow:
 
  cancelling/ending  a workflow is only finish a workflow, but not 'delete' the workflow.
 If you cancel the workflow, the workflow instance doesn't gets deleted and it can process an "end" statement. Something like ProcessInstance.end() or an specific end node in your worklow.
