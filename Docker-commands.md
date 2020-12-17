@@ -8,6 +8,9 @@ into a docker container and review all files of this container
 
 `$ sudo docker ps -a` Show all containers info, include not running container (default shows just running)
 
+grep search
+`$ docker logs containername 2>&1 | grep "15/Dec/2020"`
+
 `$ sudo docker exec -it e9df95f4b1e3 /bin/bash`
 
 `[root@e9df95f4b1e3 tomcat]# ls
