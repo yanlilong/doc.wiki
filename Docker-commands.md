@@ -45,3 +45,5 @@ get host maschine ip adresse of docker
        valid_lft forever preferred_lft forever`
 
 grep "text"  alfresco.log.2020-08-25
+
+5. `docker-compose down --rmi all`
