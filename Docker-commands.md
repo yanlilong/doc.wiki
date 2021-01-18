@@ -69,3 +69,7 @@ Compose uses an alternate file to build with. A build path must also be specifie
 build:
   context: .
   dockerfile: Dockerfile-alternate
+
+
+### 7.Docker UI
+docker run -d -p 9000:9000 --restart always -v /var/run/docker.sock:/var/run/docker.sock -v /opt/portainer:/data portainer/portainer
