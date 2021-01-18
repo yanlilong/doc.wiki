@@ -47,3 +47,25 @@ get host maschine ip adresse of docker
 grep "text"  alfresco.log.2020-08-25
 
 5. `docker-compose down --rmi all`
+
+6.service context config in docker-compose:
+context
+
+Either a path to a directory containing a Dockerfile, or a url to a git repository.
+
+When the value supplied is a relative path, it is interpreted as relative to the location of the Compose file. This directory is also the build context that is sent to the Docker daemon.
+
+Compose builds and tags it with a generated name, and uses that image thereafter.
+
+build:
+  context: ./dir
+
+dockerfile
+
+Alternate Dockerfile.
+
+Compose uses an alternate file to build with. A build path must also be specified.
+
+build:
+  context: .
+  dockerfile: Dockerfile-alternate
