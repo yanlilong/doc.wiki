@@ -1,4 +1,6 @@
 # OAuth 2.0
+OAuth 2.0 defines an authorization layer and separating the role of the client(client) from  resource owner
+
 OAuth 2.0 enables a third-party application to obtain limited to an HTTP service, either on behalf of a resource owner by orchestrating an approval interaction between the resource owner and the HTTP service, or by allowing the third-party application to obtain access on its own behalf.
 open questions:
 1. how can define limited resource?
