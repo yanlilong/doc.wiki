@@ -36,3 +36,6 @@ You can do the following Refactoring to avoid mock method of the contructor:
 
 `}`
 
+### Mock method and return many results
+// Mock the call of foo of any object to provide 2 results
+when(mock.foo(any(), any())).thenReturn("result1", "result2");
