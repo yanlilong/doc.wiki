@@ -13,6 +13,7 @@ Java has a lot of packages too. From this point there are no difference between 
 
 A program will not compile if there  are
 missing packages or if there are unnecessary packages.
-e.g. ```
+e.g. 
+```
 ./prog.go:5:8: imported and not used: "fmt" Go build failed.
 ```
