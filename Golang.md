@@ -18,3 +18,8 @@ e.g.
 ./prog.go:5:8: imported and not used: "fmt" 
 Go build failed.
 ```
+```
+./prog.go:7:2: undefined: fmt
+
+Go build failed.
+```
