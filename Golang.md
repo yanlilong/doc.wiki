@@ -1,0 +1,1 @@
+Difference between Go and Java![Java Compilation](https://i.stack.imgur.com/uQyXQ.png)
