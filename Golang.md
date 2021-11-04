@@ -15,5 +15,6 @@ A program will not compile if there  are
 missing packages or if there are unnecessary packages.
 e.g. 
 ```
-./prog.go:5:8: imported and not used: "fmt" Go build failed.
+./prog.go:5:8: imported and not used: "fmt" 
+Go build failed.
 ```
