@@ -9,4 +9,10 @@ Go compiles code with go compiler to machine code
 * input and  output
 * sorting
 * and text manipulation
+Java has a lot of packages too. From this point there are no difference between Go and Java as a language.
 
+A program will not compile if there  are
+missing packages or if there are unnecessary packages.
+e.g. ```
+./prog.go:5:8: imported and not used: "fmt" Go build failed.
+```
