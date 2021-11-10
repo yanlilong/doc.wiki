@@ -16,6 +16,10 @@ missing packages or if there are unnecessary packages.
 **better as JAVA**
 e.g. 
 ```
+
+## Interfaces
+Interface types express **generalizations or abstractions** about the behavior s of other types
+
 ./prog.go:5:8: imported and not used: "fmt" 
 Go build failed.
 ```
