@@ -27,3 +27,4 @@ Spring boot read application.yml,then read application.properties. If a property
 
 
 [Spring-Boot-Logging](https://github.com/yanlilong/doc/wiki/Spring-Boot-Logging)
+### Spring-Boot- Managing Quartz Job with actuator
