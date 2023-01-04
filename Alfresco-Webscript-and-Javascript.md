@@ -1,0 +1,10 @@
+Client-site webscript
+http://localhost:8082/share/page/index/all
+
+Extension of client site webscript:
+
+
+
+[
+https://gist.github.com/CesarCapillas/6f7692a1d657ce43851598ca9d5ecaa1#file-get-user-info-js
+[Importing JS](https://gist.github.com/CesarCapillas/6f7692a1d657ce43851598ca9d5ecaa1)](https://gist.github.com/CesarCapillas/6f7692a1d657ce43851598ca9d5ecaa1#file-get-user-info-js)
