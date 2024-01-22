@@ -11,3 +11,6 @@ chmod 600 ~/.ssh/gitlab_rsa
 chmod 644 ~/.ssh/gitlab.pub
 
 ssh-add ~/.ssh/gitlab_rsa
+>ls -hl
+`total 216K`
+`drwx-----x 3 root root   4.0K Jan 10 12:55 `
