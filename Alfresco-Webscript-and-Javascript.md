@@ -12,3 +12,7 @@ https://gist.github.com/CesarCapillas/6f7692a1d657ce43851598ca9d5ecaa1#file-get-
 Alfresco jscript api doku
 
 https://doc.alfrescocn.com:10443/docs/api/api-1au43iffdv2l1
+
+
+
+TYPE:'pr:user' AND EXISTS:'pr:username'
