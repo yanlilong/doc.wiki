@@ -25,3 +25,6 @@ Resolution
         arm64: [https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/stable/openshift-client-linux-arm64-rhel8.tar.gz](https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fmirror.openshift.com%2Fpub%2Fopenshift-v4%2Fx86_64%2Fclients%2Focp%2Fstable%2Fopenshift-client-linux-arm64-rhel8.tar.gz)
         s390x: [https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/stable/openshift-client-linux-s390x-rhel8.tar.gz](https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fmirror.openshift.com%2Fpub%2Fopenshift-v4%2Fx86_64%2Fclients%2Focp%2Fstable%2Fopenshift-client-linux-s390x-rhel8.tar.gz)
         ppc64le: [https://mirror.openshift.com/pub/openshift-v4/x86_64/clients/ocp/stable/openshift-client-linux-ppc64le-rhel8.tar.gz](https://access.redhat.com/bounce/?externalURL=https%3A%2F%2Fmirror.openshift.com%2Fpub%2Fopenshift-v4%2Fx86_64%2Fclients%2Focp%2Fstable%2Fopenshift-client-linux-ppc64le-rhel8.tar.gz)
+
+sudo cp kubectl /usr/local/bin/
+sudo cp oc /usr/local/bin/
